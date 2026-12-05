@@ -16,29 +16,46 @@
             <a href="content.html">Content</a>
             <a href="contact.html">Contact</a>
         </nav>
-        <h2 id="main-content">Friend List</h2>
+        <h2 id="main-content">Friend List</h2> <!-- changing this heading insead of adding one for friend details view -->
     </header>
     <main>
-        <input type="text" name="searchBar" id="searchBar" aria-label="search bar">
-        <img src="images/magnefyingGlass.png" alt="search bar button" aria-label="search bar button" tabindex="0">
-        <table>
-            <tr>
-                <th>Names</th>
-                <th>Number of Records</th>
-            </tr>
-            <tr>
-                <td>Lynx</td>
-                <td>3</td>
-            </tr>
-            <tr>
-                <td>Yaro</td>
-                <td>5</td>
-            </tr>
-            <tr>
-                <td>Avely</td>
-                <td>2</td>
-            </tr>
-        </table>
+        <div class="friend-list-content">
+            <input type="text" name="searchBar" id="searchBar" aria-label="search bar">
+            <img src="images/magnefyingGlass.png" alt="search bar button" aria-label="search bar button" tabindex="0">
+            <table>
+                <tr>
+                    <th>Names</th>
+                    <th>Number of Records</th>
+                </tr>
+                <tr>
+                    <td>Lynx</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>Yaro</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>Avely</td>
+                    <td>2</td>
+                </tr>
+            </table>
+        </div>
+        
+        <div class="friend-details">
+            <div aria-label="record info">
+                <h3>Lion King</h3>
+                <div>
+                    <h4>Review</h4>
+                    <p aria-label="rating">8 <img src="images/rating.png" alt="star icon"></p>
+                </div>
+                <p>Great songs! </p>
+                <div>
+                    <img src="images/calendar.png" alt="Watch date: ">
+                    <p>03.12.2026</p>
+                </div>
+            </div>
+        </div>
     </main>
 </body>
 </html>
