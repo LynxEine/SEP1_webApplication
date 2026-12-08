@@ -110,6 +110,10 @@ nav li:hover, nav li:focus-within {
     background-color: var(--color-light-blue-mobile-nav);
 }
 
+nav .active:hover, nav .active:focus-within {
+    background-color: white;
+}
+
 header {
     display: flex;
     flex-direction: row;
@@ -198,7 +202,7 @@ nav li {
     }
     nav a {
         color: var(--color-grey);
-        padding: 0 1.25rem 0 1.25rem;
+        padding: 0.25rem 1.25rem 0 1.25rem;
     }
     nav .active a {
         color: white !important;

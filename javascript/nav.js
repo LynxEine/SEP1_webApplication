@@ -12,11 +12,14 @@ menubtn.addEventListener("click", () => {
 
 document.addEventListener("scroll", () => {
     nav.classList.remove("opened")
+    h1.classList.remove("opened");
+    menuimg.src = "images/menu-icon.png"
 })
 
 document.addEventListener("click", (event) => {
     if (header && !header.contains(event.target)) {
         nav.classList.remove("opened");
         h1.classList.remove("opened");
+        menuimg.src = "images/menu-icon.png"
     }
 })
