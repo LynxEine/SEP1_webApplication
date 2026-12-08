@@ -3,7 +3,7 @@
 
     --phone-main-ft: 1.5rem;
     --phone-h1-ft: 4rem;
-    --phone-h2-ft: 2.5rem;
+    --phone-h2-ft: 2.7rem;
     --phone-nav-ft: 4rem;
     --tablet-main-ft: 1.875rem;
     --tablet-h1-ft: 4rem;
@@ -64,12 +64,14 @@ h1.opened {
 
 h1, h2 {
     color: var(--color-blue);
+    text-transform: uppercase;
 }
 
 h2 {
     font-size: var(--phone-h2-ft);
     font-weight: var(--h2-fw);
     text-align: center;
+    padding: 1.5rem;
 }
 
 nav {
