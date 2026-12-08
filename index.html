@@ -4,29 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contedex | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=Jomhuria&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="javascript/nav.js" defer></script>
 </head>
 <body>
     <header>
         <a href="#main-content" class="skip-link" aria-label="skip-link"></a>
-        <img src="images/menuIcon.png" alt="menuButton">
+        <div class="menu-button"><img src="images/menu-icon.png" alt="menuButton"></div>
         <h1>CONTEDEX</h1>
         <nav>
-            <a href="index.html">Home</a>
-            <a href="friends.html">Freinds</a>
-            <a href="content.html">Content</a>
-            <a href="contact.html">Contact</a>
+            <ul>
+                <li class="active"><a href="index.html">Home</a></li>
+                <li><a href="friends.html">Friends</a></li>
+                <li><a href="content.html">Content</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </nav>
-        <h2 id="main-content">Project Overview</h2>
     </header>
-    <main>
-        
-        <p>The purpose of our application is to store data about what people have read 
-            or watched. The target group of people could be just a group of friends. 
-            Furthermore, the friends have records where they save information about their 
-            experience after, for example, reading a book. You can add books, series, 
-            films, and musicals; any of these could be called content unit. The main user 
-            of the application would be a friend who collects data and inserts it to the 
-            application; this friend could be called administrator.</p>
+    <main id="main-content">
+        <h2>PROJECT OVERVIEW</h2>
+        <p>The purpose of our application is to store data about what people have read
+            or watched. The target group of people could be just a group of <span>friends</span>.
+            Furthermore, the friends have <span>records</span> where they save information about their
+            experience after, for example, reading a book. You can add <span>books, series,
+            films, and musicals</span>; any of these could be called <span>content unit</span>. The main user
+            of the application would be a friend who collects data and inserts it to the
+            application; this friend could be called <span>administrator</span>.</p>
     </main>
 </body>
 </html>

@@ -1,0 +1,235 @@
+:root{
+    /* naming dictionary: bg - background, fs - font size, fw - font weight, lh - line height */
+
+    --phone-main-ft: 1.5rem;
+    --phone-h1-ft: 4rem;
+    --phone-h2-ft: 2.5rem;
+    --phone-nav-ft: 4rem;
+    --tablet-main-ft: 1.875rem;
+    --tablet-h1-ft: 4rem;
+    --tablet-h2-ft: 2.5rem;
+    --desktop-main-ft: 2.25rem;
+    --desktop-h1-ft: 6rem;
+    --desktop-h2-ft: 3rem;
+
+    --h1-fw: 400;
+    --h2-fw: 800;
+    --main-fw: 800;
+
+    --color-black: #1B1B1B;
+    --color-blue: #06B6C9;
+    --color-light-blue: rgb(30 186 204 / 0.25);
+    --color-grey: #606060;
+    --color-light-blue-mobile-nav: rgb(30 186 204);
+
+    --phone-burger-icon-width: 1.1875rem;
+    --phone-burger-icon-height: 1.0625rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('../images/background-phone.svg');
+    background-size: cover;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    font-size: var(--phone-main-ft);
+    font-weight: var(--main-fw);
+    font-family: "Beiruti", sans-serif;
+    color: var(--color-black);
+
+    flex: 1;
+}
+
+h1 {
+    z-index: 1;
+    font-family: "Jomhuria", serif;
+    font-size: var(--phone-h1-ft);
+    font-weight: var(--h1-fw);
+    line-height: 0.5;
+    padding-top: 1rem
+}
+
+h1.opened {
+    color: white;
+}
+
+h1, h2 {
+    color: var(--color-blue);
+}
+
+h2 {
+    font-size: var(--phone-h2-ft);
+    font-weight: var(--h2-fw);
+    text-align: center;
+}
+
+nav {
+    font-family: "Jomhuria", serif;
+    font-size: var(--phone-h2-ft);
+    font-weight: var(--h1-fw);
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    background: #00f;
+    color: #fff;
+    padding: 8px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 0.6rem 0 0 0.75rem;
+}
+
+nav li.active a {
+    color: var(--color-blue);
+}
+
+nav li.active {
+    background-color: white;
+}
+
+nav li:hover, nav li:focus-within {
+    background-color: var(--color-light-blue-mobile-nav);
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    position: absolute;
+    left: -100%;
+    flex-direction: column;
+    padding: 4rem 0 0;
+    min-height: 100dvh;
+    min-width: 80vw;
+    background: var(--color-blue);
+    transition: left 0.5s ease;
+}
+
+nav.opened ul {
+    left: 0;
+}
+
+.menu-button {
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    padding: 1rem 0 0.75rem 1rem;
+}
+
+.menu-button img {
+    width: var(--phone-burger-icon-width);
+    height: var(--phone-burger-icon-height);
+}
+
+nav li {
+    font-size: var(--phone-nav-ft);
+    margin: 2rem 1rem 0 1rem;
+    border-radius: 0.625rem;
+}
+
+@media (min-width: 768px) {
+    body {
+        background-image: url('../images/background-desktop-and-tablet.svg');
+    }
+    main {
+        font-size: var(--tablet-main-ft);
+    }
+    h1 {
+        font-size: var(--tablet-h1-ft);
+        line-height: 0.7;
+        padding-top: 0;
+        transform: translateY(0.25rem);
+    }
+    h2, nav li {
+        font-size: var(--tablet-h2-ft);
+    }
+    .menu-button {
+        display: none;
+    }
+    header {
+        padding: 1rem;
+        justify-content: space-between;
+    }
+    nav {
+        display: block;
+    }
+    nav ul {
+        gap: 0.5rem;
+    }
+    nav ul {
+        position: relative;
+        left: 0;
+        flex-direction: row;
+        padding: 0;
+        min-height: 0;
+        min-width: 0;
+        background: none;
+    }
+    nav li {
+        margin: 0;
+        border-radius: 3.125rem;
+        transition: background-color 0.5s ease, transform 0.5s ease;
+    }
+    nav a {
+        color: var(--color-grey);
+        padding: 0 1.25rem 0 1.25rem;
+    }
+    nav .active a {
+        color: white !important;
+    }
+    nav li:hover, nav li:focus-within {
+        transform: translateY(-0.5rem);
+        background-color: var(--color-light-blue);
+    }
+    nav .active {
+        background-color: var(--color-blue) !important;
+    }
+    nav .active:hover, nav .active:focus-within {
+        background-color: var(--color-blue);
+    }
+}
+
+@media (min-width: 1024px) {
+    main {
+        font-size: var(--desktop-main-ft);
+    }
+    h1 {
+        font-size: var(--desktop-h1-ft);
+    }
+    h2, nav li {
+        font-size: var(--desktop-h2-ft) !important;
+    }
+    header {
+        padding: 2rem;
+        justify-content: space-between;
+    }
+    nav a {
+        padding: 0.5rem 2.5rem 0 2.5rem;
+    }
+}

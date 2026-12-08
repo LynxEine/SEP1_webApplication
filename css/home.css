@@ -1,0 +1,48 @@
+:root{
+    /* naming dictionary: bg - background, fs - font size, fw - font weight, lh - line height */
+
+    --color-span: #06B6C9;
+}
+
+main {
+    padding-top: 2rem;
+}
+
+.hero {
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 1rem;
+}
+
+p {
+    text-align: justify;
+    padding: 0 5vw 0 5vw;
+}
+
+span {
+    color: var(--color-span);
+}
+
+@media (min-width: 768px) {
+    h2 {
+        margin-bottom: 1rem;
+    }
+    p {
+        text-align: justify;
+        padding: 0 10vw 0 10vw;
+    }
+    main {
+        padding-top: 5rem;;
+    }
+}
+
+@media (min-width: 1024px) {
+    p {
+        padding-inline: clamp(10vw, 25vw, 25vw);
+    }
+    main {
+        padding-top: 4rem;;
+    }
+}
