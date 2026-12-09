@@ -5,6 +5,15 @@
 
     --color-black: #1B1B1B;
     --color-blue: #06B6C9;
+    --color-white: #fff;
+    --color-grey: #606060;
+
+    --h1-fw: 400;
+    --h2-fw: 800;
+    --main-fw: 800;
+
+    --td-th-height: 3.125rem;
+    --td-th-width: 12rem;
 }
 
 main{
@@ -15,6 +24,7 @@ main{
 }
 
 .search-bar{
+    position: sticky;
     width: 80%;
     border: 0.2rem solid var(--color-blue);
     border-radius: 0.8rem;
@@ -24,6 +34,7 @@ main{
 }
 
 .search-icon{
+    position: sticky;
     position: relative;
     left: -2.1rem;
     top: 0.9rem;
@@ -32,10 +43,48 @@ main{
 p{
     display: inline;
 }
+header{
+    position: sticky;
+}
 
 
 
 
+th{
+    background-color: var(--color-blue);
+    color: var(--color-white);
+    font-weight: var(--main-fw);
+    height: var(--td-th-height);
+    
+}
+
+td{
+    background-color: var(--color-white);
+    border-top: 2px dashed var(--color-grey);
+    height: var(--td-th-height);
+    color: var(--color-grey);
+    width: var(--td-th-width);
+    padding-left: 1rem;
+    padding-right: 1rem;
+    min-width: auto;
+}
+
+div.table {
+    overflow-x: auto;
+}
+
+table {
+  margin-top: 1.5rem;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.table th {
+    position: sticky;
+    top: 0;
+    background-color: #62b5c5; 
+    z-index: 2;
+}
 
 @media (min-width: 768px) {
 

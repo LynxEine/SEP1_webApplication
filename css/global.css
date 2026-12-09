@@ -40,7 +40,7 @@ body {
     flex-direction: column;
 }
 
-main {
+main, input {
     font-size: var(--phone-main-ft);
     font-weight: var(--main-fw);
     font-family: "Beiruti", sans-serif;
@@ -71,7 +71,7 @@ h2 {
     font-size: var(--phone-h2-ft);
     font-weight: var(--h2-fw);
     text-align: center;
-    padding: 1.5rem;
+    padding: 1.2rem;
 }
 
 nav {
