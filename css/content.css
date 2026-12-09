@@ -23,21 +23,23 @@ main{
     text-align: center;
 }
 
-.search-bar{
-    position: sticky;
+.search-bar-container {
+    display: flex;
     width: 80%;
+    align-items: center;
+
     border: 0.2rem solid var(--color-blue);
     border-radius: 0.8rem;
-    height: 3rem;
-    position: relative;
-    left: 1.3rem;
+}
+
+.search-bar{
+    margin: 0.5rem;
+    width: 100%;
+    border: none;
 }
 
 .search-icon{
-    position: sticky;
-    position: relative;
-    left: -2.1rem;
-    top: 0.9rem;
+    margin-right: 0.5rem;
 }
 
 p{
@@ -63,33 +65,33 @@ td{
     border-top: 2px dashed var(--color-grey);
     height: var(--td-th-height);
     color: var(--color-grey);
-    width: var(--td-th-width);
+    min-width: var(--td-th-width);
     padding-left: 1rem;
     padding-right: 1rem;
-    min-width: auto;
 }
 
 div.table {
-    overflow-x: auto;
 }
 
 table {
-  margin-top: 1.5rem;
-  border-collapse: collapse;
-  width: 100%;
+    margin-top: 1.5rem;
+    border-collapse: collapse;
+    width: 100%;
 }
 
 .table th {
-    position: sticky;
-    top: 0;
-    background-color: #62b5c5; 
-    z-index: 2;
+    min-width: 20vh;
+    background-color: #62b5c5;
 }
 
 @media (min-width: 768px) {
-
+    .search-bar-container {
+        width: 60%;
+    }
 }
 
 @media (min-width: 1024px) {
-
+    .search-bar-container {
+        width: 30%;
+    }
 }
