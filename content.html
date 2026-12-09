@@ -1,66 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contedex | Content</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=Jomhuria&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/content.css">
-    <script src="javascript/nav.js" defer></script>
-</head>
-<body>
-<header>
-    <a href="#main-content" class="skip-link" aria-label="skip-link"></a>
-    <div class="menu-button"><img src="images/menu-icon.png" alt="menuButton"></div>
-    <h1>Contedex</h1>
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="friends.html">Friends</a></li>
-            <li class="active"><a href="content.html">Content</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-    <main id="main-content">
-        <h2>Content</h2>
-        <div class="search-bar-container">
-            <input type="text" name="search-bar" class="search-bar" aria-label="search bar">
-            <img class="search-icon" src="images/search-icon.png" alt="search bar button" aria-label="search bar button" tabindex="0">
-        </div>
-        <div class="content-list-content">
-            <div class="table">
-                <table>
-                    <tr>
-                        <th>Title</th>
-                        <th>Category</th>
-                        <th>Genres</th>
-                        <th>Average Rating</th>
-                    </tr>
-                    <tr tabindex="0">
-                        <td>Skrum: The Art of</td>
-                        <td>Book</td>
-                        <td>Self-help, Non-Fiction</td>
-                        <td>Not rated yet</td>
-                    </tr>
-                    <tr tabindex="0">
-                        <td>Interstellar</td>
-                        <td>Film</td>
-                        <td>Unknown</td>
-                        <td>8.7</td>
-                    </tr>
-                    <tr tabindex="0">
-                        <td>Lion King</td>
-                        <td>Musical</td>
-                        <td>Adventure, Fantasy</td>
-                        <td>8.5</td>
-                    </tr>
-                </table>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contedex | Content</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=Jomhuria&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/global.css">
+        <link rel="stylesheet" href="css/content.css">
+        <script src="javascript/nav.js" defer></script>
+        <script src="javascript/updating-data.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <a href="#main-content" class="skip-link" aria-label="skip-link"></a>
+            <div class="menu-button"><img src="images/menu-icon.png" alt="menuButton"></div>
+            <h1>Contedex</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="friends.html">Friends</a></li>
+                    <li class="active"><a href="content.html">Content</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main id="main-content">
+            <h2>Content</h2>
+            <div class="search-bar-container">
+                <input type="text" name="search-bar" class="search-bar" aria-label="search bar">
+                <img class="search-icon" src="images/search-icon.png" alt="search bar button" aria-label="search bar button" tabindex="0">
             </div>
-        </div>
-        <br>
-    </main>
+            <div class="content-list-content">
+                <div class="table">
+                    <table>
+                        <tr>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Genres</th>
+                            <th>Average Rating</th>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            <br>
+        </main>
+        
+    </body>
 </html>
