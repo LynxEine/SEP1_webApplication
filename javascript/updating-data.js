@@ -39,3 +39,33 @@ function savingData(data){
 function errorFunction(error) {
     console.error(error);
 }
+
+
+function search(){
+    const searchValue = searchBar.value.trim().toLowerCase();
+    const rows = document.querySelectorAll("table tr:not(:first-child):not(.no-results-message)")
+    const noResults = document.querySelector(".no-results-message")
+    let results = 0;
+    rows.forEach(row => {
+        const text = row.textContent.toLowerCase();
+        if (text.includes(searchValue)){
+            row.style.display = "";  
+            results +=1;
+        } else{
+            row.style.display ="none"
+        }
+    })
+    if (results == 0){
+        noResults.style.display = "table-row";
+    } else {
+        noResults.style.display = "none"
+    }
+}
+
+const searchBar = document.querySelector(".search-bar")
+const searchIcon = document.querySelector(".search-icon")
+searchBar.addEventListener("input", search)   
+searchIcon.addEventListener("click", search) 
+searchIcon.addEventListener("keydown", e => { 
+    if (e.key == "Enter") search()
+})

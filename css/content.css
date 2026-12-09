@@ -63,6 +63,9 @@ th{
     color: var(--color-white);
     font-weight: var(--main-fw);
     height: var(--td-th-height);
+    min-width: var(--td-th-width);
+    padding-left: 1rem;
+    padding-right: 1rem;
     
 }
 
@@ -94,7 +97,15 @@ table {
     box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.25);
 }
 
+.no-results-message{
+    display: none;
+    height: 7rem;
+}
 
+.no-results-message td:hover, td:focus-visible{
+    background-color: var(--color-white);
+    color: var(--color-grey);
+}
 
 ::-webkit-scrollbar {
     height: 0.4rem;
