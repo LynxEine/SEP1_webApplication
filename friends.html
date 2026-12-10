@@ -9,7 +9,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=Jomhuria&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/content.css">
+        <link rel="stylesheet" href="css/friends.css">
+    <script src="javascript/friends.js" defer></script>
     <script src="javascript/nav.js" defer></script>
+    
 </head>
 <body>
 <header>
@@ -27,42 +30,157 @@
 </header>
     <main id="main-content">
         <h2>Friend List</h2> <!-- changing this heading insead of adding one for friend details view -->
-        <div class="friend-list-content">
-            <input type="text" name="searchBar" id="searchBar" aria-label="search bar">
-            <img src="images/search-icon.png" alt="search bar button" aria-label="search bar button" tabindex="0">
+        
+        
+        <div class="search-bar-container">
+        <input type="text" name="searchBar" id="searchBar" class="search-bar" aria-label="search bar">
+        <img class="search-icon" src="images/search-icon.png" alt="search bar button" aria-label="search bar button" tabindex="0">
+    </div>
+    
+     <div class="friend-list-content">
+        <div class="table">
             <table>
+                <thead>
                 <tr>
                     <th>Names</th>
                     <th>Number of Records</th>
                 </tr>
-                <tr>
+                </thead>
+                <tbody>
+                <tr data-friend="lynx" tabindex="0">
                     <td>Lynx</td>
                     <td>3</td>
                 </tr>
-                <tr>
+                <tr data-friend="yaro" tabindex="0">
                     <td>Yaro</td>
                     <td>5</td>
                 </tr>
-                <tr>
+                <tr data-friend="avely" tabindex="0">
                     <td>Avely</td>
                     <td>2</td>
                 </tr>
+                <tr class="no-results-message">
+            <td colspan="2">No results were found.</td>
+            </tr>
+                </tbody>
             </table>
-        </div>
-        
-        <div class="friend-details">
-            <div aria-label="record info">
-                <h3>Lion King</h3>
-                <div>
-                    <h4>Review</h4>
-                    <p aria-label="rating">8 <img src="images/rating.png" alt="star icon"></p>
-                </div>
-                <p>Great songs! </p>
-                <div>
-                    <img src="images/calendar.png" alt="Watch date: ">
-                    <p>03.12.2026</p>
-                </div>
             </div>
+        </div>
+        <div class="friend-details" data-friend="avely" hidden>
+            <article class="record-card" aria-label="record info">
+         <div class="record-header">
+                <h3>Lion King</h3>
+            <p class="rating" aria-label="rating">8 
+                <img src="images/rating.png" alt="star icon"></p>
+        </div>
+        <div class="review">
+            <h4>Review</h4>
+            <p>Great songs!</p>
+        </div>
+        <div class="watch-date">
+            <img src="images/calendar.png" alt="Watch date: ">
+            <p>03.12.2026</p>
+        </div>
+            </article>
+            
+            
+            
+            <article class="record-card" aria-label="record info">
+                <div class="record-header">
+                    <h3>Rick and Morty</h3>
+                    <p class="rating" aria-label="rating">10 
+                <img src="images/rating.png" alt="star icon"></p>
+                </div>
+                <div class="review">
+            <h4>Review</h4>
+            <p>Rick: Listen, Morty, I hate to break it to you, but what people call "love" is just a chemical reaction that compels animals to breed. It hits hard, Morty, then it slowly fades, leaving you stranded in a failing marriage. I did it. Your parents are gonna do it.</p>
+        </div>
+        <div class="watch-date">
+            <img src="images/calendar.png" alt="Watch date: ">
+            <p>11.11.2022</p>
+        </div>
+            </article>
+        </div>
+
+        
+         <div class="friend-details" data-friend="yaro" hidden>
+    <article class="record-card" aria-label="record info">
+        <div class="record-header">
+            <h3>Rick and Morty</h3>
+            <p class="rating" aria-label="rating">9 <img src="images/rating.png" alt="star icon"></p>
+        </div>
+        <div class="review">
+            <h4>Review</h4>
+            <p>Morty: Nobody exists on purpose. Nobody belongs anywhere. Everybody's gonna die. Come watch TV.</p>
+        </div>
+        <div class="watch-date">
+            <img src="images/calendar.png" alt="Watch date: ">
+            <p>12.12.2025</p>
+        </div>
+    </article>
+
+    <article class="record-card" aria-label="record info">
+        <div class="record-header">
+            <h3>Interstellar</h3>
+            <p class="rating" aria-label="rating">8 <img src="images/rating.png" alt="star icon"></p>
+        </div>
+         <div class="review">
+            <h4>Review</h4>
+            <p>Great movie!</p>
+        </div>
+        <div class="watch-date">
+            <img src="images/calendar.png" alt="Watch date: ">
+            <p>09.14.2014</p>
+        </div>
+    </article>
+         </div>
+
+
+        <div class="friend-details" data-friend="lynx" hidden>
+    <article class="record-card" aria-label="record info">
+        <div class="record-header">
+            <h3>Shrek</h3>
+            <p class="rating" aria-label="rating">8 <img src="images/rating.png" alt="star icon"></p>
+        </div>
+        <div class="review">
+            <h4>Review</h4>
+            <p>Nice songs!</p>
+        </div>
+        <div class="watch-date">
+            <img src="images/calendar.png" alt="Watch date: ">
+            <p>09.24.2019</p>
+        </div>
+    </article>
+
+    <article class="record-card" aria-label="record info">
+        <div class="record-header">
+            <h3>Scrum The Art of Doing Twice the Work in Half the Time by Jeff Sutherland</h3>
+            <p class="rating" aria-label="rating">6.5 <img src="images/rating.png" alt="star icon"></p>
+        </div>
+        <div class="review">
+            <h4>Review</h4>
+            <p>Useful ideas, but it repeats itself a lot. The Scrum Guide covers the basics in less time.</p>
+        </div>
+        <div class="watch-date">
+            <img src="images/calendar.png" alt="Watch date: ">
+            <p>04.16.2020</p>
+        </div>
+    </article>
+
+    <article class="record-card" aria-label="record info">
+        <div class="record-header">
+            <h3>Shrek 2</h3>
+            <p class="rating" aria-label="rating">7 <img src="images/rating.png" alt="star icon"></p>
+        </div>
+        <div class="review">
+            <h4>Review</h4>
+            <p>Still great songs but preferred first Shrek musical.</p>
+        </div>
+        <div class="watch-date">
+            <img src="images/calendar.png" alt="Watch date: ">
+            <p>09.24.2021</p>
+        </div>
+    </article>
         </div>
     </main>
 </body>
