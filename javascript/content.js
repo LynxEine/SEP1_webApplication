@@ -33,6 +33,13 @@ function savingData(data){
 
         tableRow.append(titleData, typeData, genresData, averageRatingData);
         contentTable.append(tableRow);
+
+        tableRow.addEventListener("click", () => clickTableRow(unit.title))
+
+        function clickTableRow(unit){
+            localStorage.setItem("selectedContentUnit", unit)
+            window.open("content-details.html", "_self")
+        }
     }
 }
 
@@ -69,3 +76,5 @@ searchIcon.addEventListener("click", search)
 searchIcon.addEventListener("keydown", e => { 
     if (e.key == "Enter") search()
 })
+
+

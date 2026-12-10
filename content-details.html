@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contedex | Content</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Beiruti:wght@200..900&family=Jomhuria&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/content-details.css">
+    <script src="javascript/nav.js" defer></script>
+    <script src="javascript/content-details.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href=".main-content" class="skip-link" aria-label="skip-link"></a>
+        <div class="menu-button"><img src="images/menu-icon.png" alt="menuButton"></div>
+        <h1>Contedex</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="friends.html">Friends</a></li>
+                <li class="active"><a href="content.html">Content</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main-content">
+            <h2 id="content-heading">Lion King</h2>
+            <div class="content-details"> <!-- might have to add a div for each thing here to make them on same line easily -->
+                <div>
+                    <label for="content-author">Author: </label>
+                    <p id="content-author">Roger Allers and Rob Minkoff</p> 
+                </div>
+                <div>
+                    <label for="content-genres">Genres: </label>
+                    <p id="content-genres">Adventure, Fantasy</p> 
+                </div>
+                <div>
+                    <label for="content-category">Category: </label>
+                    <p id="content-category">Musical</p>
+                </div>
+                <div>
+                    <label for="content-date-of-production">Date of production: </label>
+                    <p id="content-date-of-production">24.06.1994</p>
+                </div>
+                <div>
+                    <label for="content-average-rating">Average rating: </label>
+                    <p id="content-average-rating">8.5</p>
+                </div>
+                <div >
+                    <label for="content-number-of-watches" >Number of watches: </label>
+                    <p id="content-number-of-watches">3</p> 
+                </div>
+                <div class="div-lenght" hidden>
+                    <label for="content-length">Length: </label>
+                    <p id="content-length">1h 28min</p>
+                </div>
+                <div class="div-best-song" hidden>
+                    <label for="content-best-song">Best song: </label>
+                    <p id="content-best-song">Circle of Life</p>
+                </div>
+                <div class="div-number-of-pages" hidden>
+                    <label for="content-number-of-pages">Number of pages: </label>
+                    <p id="content-number-of-pages">Circle of Life</p>
+                </div>
+                <div class="div-number-of-seasons" hidden>
+                    <label for="content-number-of-seasons">Number of seasons: </label>
+                    <p id="content-number-of-seasons">Circle of Life</p>
+                </div>
+            </div>
+    </main>
+</body>
+</html>
