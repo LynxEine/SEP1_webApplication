@@ -5,12 +5,11 @@
 
     --color-black: #1B1B1B;
     --color-blue: #06B6C9;
+    --color-light-blue: #e0f5f7;
     --color-white: #fff;
     --color-grey: #606060;
-
-    --h1-fw: 400;
-    --h2-fw: 800;
-    --main-fw: 800;
+    --color-grey-scrollbar: #06b5c980;
+    --color-grey-scrollbar-hover: #06b5c9be;
 
     --td-th-height: 3.125rem;
     --td-th-width: 12rem;
@@ -23,21 +22,28 @@ main{
     text-align: center;
 }
 
-.search-bar{
-    position: sticky;
+body{
+    overflow-x: hidden;
+}
+
+.search-bar-container {
+    display: flex;
     width: 80%;
+    align-items: center;
+
     border: 0.2rem solid var(--color-blue);
     border-radius: 0.8rem;
-    height: 3rem;
-    position: relative;
-    left: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+
+.search-bar{
+    margin: 0.5rem;
+    width: 100%;
+    border: none;
 }
 
 .search-icon{
-    position: sticky;
-    position: relative;
-    left: -2.1rem;
-    top: 0.9rem;
+    margin-right: 0.5rem;
 }
 
 p{
@@ -47,7 +53,9 @@ header{
     position: sticky;
 }
 
-
+input{
+    background-color: transparent;
+}
 
 
 th{
@@ -55,6 +63,9 @@ th{
     color: var(--color-white);
     font-weight: var(--main-fw);
     height: var(--td-th-height);
+    min-width: var(--td-th-width);
+    padding-left: 1rem;
+    padding-right: 1rem;
     
 }
 
@@ -63,33 +74,115 @@ td{
     border-top: 2px dashed var(--color-grey);
     height: var(--td-th-height);
     color: var(--color-grey);
-    width: var(--td-th-width);
+    min-width: var(--td-th-width);
     padding-left: 1rem;
     padding-right: 1rem;
-    min-width: auto;
 }
 
-div.table {
-    overflow-x: auto;
+tr:hover td{
+    background-color: var(--color-light-blue);
+    color: var(--color-black) ;
 }
 
 table {
-  margin-top: 1.5rem;
-  border-collapse: collapse;
-  width: 100%;
+    border-collapse: collapse;
+    width: auto;
 }
 
-.table th {
-    position: sticky;
-    top: 0;
-    background-color: #62b5c5; 
-    z-index: 2;
+.table{
+    width: 100%;
+    overflow: auto;
+    position: fixed;
+    left: 0;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.25);
 }
 
-@media (min-width: 768px) {
-
+.no-results-message{
+    display: none;
+    height: 7rem;
 }
 
-@media (min-width: 1024px) {
+.no-results-message td:hover, td:focus-visible{
+    background-color: var(--color-white);
+    color: var(--color-grey);
+}
 
+::-webkit-scrollbar {
+    height: 0.4rem;
+    width: 0.5rem;
+}
+
+::-webkit-scrollbar-track{
+    background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: var(--color-grey-scrollbar);
+    border-radius: 15px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background-color: var(--color-grey-scrollbar-hover);
+}
+
+
+tr:focus-visible,
+.search-icon:focus-visible, 
+input:focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 1px;
+}
+
+input:focus-visible{
+    border: none;
+    outline: none;
+    border-bottom: 2px solid var(--color-blue);
+}
+
+.search-icon:focus-visible{
+    outline-offset: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+tr:focus-visible td{
+    background-color: var(--color-light-blue);
+    color: var(--color-black);
+}
+
+tr:focus-visible{
+    outline: none;
+}
+
+@media (min-width: 950px) { /* changed from 768 to 950 bc of lenght of table */
+    .search-bar-container {
+        width: 60%;
+    }
+
+    .table {
+        width: auto;
+        border-radius: 1rem;
+        position: relative;
+    }
+
+    .search-bar-container{
+        margin-bottom: 2rem;
+    }
+}
+
+@media (min-width: 1500px) { /* changed from 1024 to  1500 bc it looked better*/
+    :root{
+        --td-th-height: 4.5rem;
+        --td-th-width: 19rem;
+    }
+    .search-bar-container{
+        height: 4rem;
+        border-radius: 1.4rem;
+        margin-bottom: 4rem;
+    }
+    .search-icon{
+        width: auto;
+        height: 2.5rem;
+        src: "/images/big-search-icon";
+    }
+    
 }

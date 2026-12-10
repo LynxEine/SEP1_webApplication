@@ -222,9 +222,14 @@ nav li {
     nav .active:hover, nav .active:focus-within {
         background-color: var(--color-blue);
     }
+    a:focus-visible{
+        border-radius: 3.125rem;
+        outline: 2px solid var(--color-blue);
+        outline-offset: 1px;
+    }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1500px) { /* changed from 1024 to 1500 bc it looked better */
     main {
         font-size: var(--desktop-main-ft);
     }
@@ -233,6 +238,9 @@ nav li {
     }
     h2, nav li {
         font-size: var(--desktop-h2-ft) !important;
+    }
+    h2{
+        margin: 2rem;
     }
     header {
         padding: 2rem;

@@ -1,0 +1,103 @@
+{
+  "friends": [
+    {
+      "username": "Lynx",
+      "records": [
+        {
+          "review": "Nice songs!",
+          "rating": 8,
+          "watchDate": {
+            "day": 3,
+            "month": 12,
+            "year": 2026
+          },
+          "contentUnit": {
+            "bestSongTitle": "Circle of Life",
+            "length": {
+              "totalSeconds": 5304
+            },
+            "title": "Lion King",
+            "author": "Roger Allers",
+            "productionDate": {
+              "day": 24,
+              "month": 6,
+              "year": 1994
+            },
+            "genres": [
+              "ADVENTURE",
+              "FANTASY"
+            ],
+            "ratings": [
+              8
+            ],
+            "class-type": "Musical"
+          }
+        }
+      ]
+    },
+    {
+      "username": "Yaro",
+      "records": [
+        {
+          "review": "Rick: Listen, Morty, I hate to break it to you, but what people call \"love\" is just a chemical reaction that compels animals to breed. It hits hard, Morty, then it slowly fades, leaving you stranded in a failing marriage. I did it. Your parents are gonna do it",
+          "rating": 10,
+          "watchDate": {
+            "day": 11,
+            "month": 11,
+            "year": 2022
+          },
+          "contentUnit": {
+            "numberOfSeasons": 0,
+            "title": "Rick and Morty",
+            "author": "Unknown",
+            "productionDate": {
+              "day": 16,
+              "month": 1,
+              "year": 2019
+            },
+            "genres": [
+              "COMEDY",
+              "FANTASY",
+              "ADVENTURE"
+            ],
+            "ratings": [
+              10
+            ],
+            "class-type": "Series"
+          }
+        }
+      ]
+    },
+    {
+      "username": "Avely",
+      "records": [
+        {
+          "review": "Cool! ",
+          "rating": 9,
+          "watchDate": {
+            "day": 16,
+            "month": 11,
+            "year": 2025
+          },
+          "contentUnit": {
+            "length": {
+              "totalSeconds": 10143
+            },
+            "title": "Interstellar",
+            "author": "Unknown",
+            "productionDate": {
+              "day": 26,
+              "month": 10,
+              "year": 2014
+            },
+            "genres": [],
+            "ratings": [
+              9
+            ],
+            "class-type": "Film"
+          }
+        }
+      ]
+    }
+  ]
+}
