@@ -56,6 +56,28 @@
         10
       ],
       "class-type": "Series"
+    },
+    {
+  
+        "bestSongTitle": "I know it's today",
+        "length": {
+        "totalSeconds": 5400
+            },
+         "title": "Shrek",
+         "author": "Andrew Adamson and Vicky Jenson",
+         "productionDate": {
+         "day": 18,
+         "month": 5,
+         "year": 2001
+            },
+         "genres": [
+            "ADVENTURE",
+            "FANTASY"
+            ],
+         "ratings": [
+              10
+            ],
+         "class-type": "Musical"
+          }
+      ]
     }
-  ]
-}

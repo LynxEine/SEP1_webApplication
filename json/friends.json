@@ -32,6 +32,36 @@
             ],
             "class-type": "Musical"
           }
+        },
+        {
+          "review": "Amazing story!",
+          "rating": 10,
+          "watchDate": {
+            "day": 10,
+            "month": 22,
+            "year": 2025
+          },
+          "contentUnit": {
+            "bestSongTitle": "I know it's today",
+            "length": {
+              "totalSeconds": 5400
+            },
+            "title": "Shrek",
+            "author": "Andrew Adamson and Vicky Jenson",
+            "productionDate": {
+              "day": 18,
+              "month": 5,
+              "year": 2001
+            },
+            "genres": [
+              "ADVENTURE",
+              "FANTASY"
+            ],
+            "ratings": [
+              10
+            ],
+            "class-type": "Musical"
+          }
         }
       ]
     },
@@ -72,7 +102,7 @@
       "username": "Avely",
       "records": [
         {
-          "review": "Cool! ",
+          "review": "Amazing movie! ",
           "rating": 9,
           "watchDate": {
             "day": 16,

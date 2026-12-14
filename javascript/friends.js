@@ -1,42 +1,77 @@
 console.log('friends.js loaded');
 
 
-const heading = document.querySelector('main h2');
-const listViews = document.querySelectorAll('.search-bar-container, .friend-list-content');
-const detailViews = document.querySelectorAll('.friend-details');
-const rows = document.querySelectorAll('tbody tr[data-friend]');
-const searchInput = document.querySelector('#searchBar');
-const noResults = document.querySelector('.no-results-message');
+const searchBar = document.querySelector(".search-bar")
+const searchIcon = document.querySelector(".search-icon")
+const tableBody = document.querySelector("tbody")
+const noResults = document.querySelector(".no-results-message")
 
-// open a friend's records
-function openFriend(row) {
-    heading.textContent = row.cells[0].textContent;
-    listViews.forEach(el => el.hidden = true);
-    detailViews.forEach(view => {
-        view.hidden = view.dataset.friend !== row.dataset.friend;
-    });
+fetch("json/friends.json")   
+    .then(response => {
+        if (!response.ok)
+            throw new Error()
+        return response.json()
+    })
+    .then(savingData)
+    .catch(errorFunction)
+
+function savingData(data){
+    const friends= data.friends
+
+    friends.sort((a,b)=> a.username.localeCompare(b.username))
+
+    for (const friend of friends) {
+        const tableRow = document.createElement("tr")
+        tableRow.tabIndex = 0
+
+        const nameData = document.createElement("td")
+        nameData.textContent = friend.username
+
+        const recordsData = document.createElement("td")
+        recordsData.textContent = friend.records.length
+
+        tableRow.append(nameData, recordsData)
+        noResults.before(tableRow)
+
+        tableRow.addEventListener("click", ()=> clickTabelRow(friend.username))
+        tableRow.addEventListener("keydown", e=>{
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault()
+                clickTabelRow(friend.username)
+            }
+        })
+    }
+
 }
 
-rows.forEach(row => {
-    row.addEventListener('click', () => openFriend(row));
-    row.addEventListener('keydown', event => {
-        if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault();
-            openFriend(row);
-        }
-    });
-});
+function clickTabelRow(username){
+    localStorage.setItem("selectedFriend", username)
+    window.open("friend-details.html", "_self")
+}
 
-// filter the table while typing
-searchInput.addEventListener('input', () => {
-    const query = searchInput.value.trim().toLowerCase();
-    let visibleCount = 0;
+function errorFunction(error){
+    console.error(error)
+}
 
+function search(){
+    const searchValue= searchBar.value.trim().toLowerCase()
+    const rows= document.querySelectorAll("tbody tr:not(.no-results-message)")
+    let results = 0
     rows.forEach(row => {
-        const matches = row.cells[0].textContent.toLowerCase().includes(query);
-        row.hidden = !matches;
-        if (matches) visibleCount++;
-    });
+        const name = row.cells[0].textContent.toLowerCase()
+        if (name.includes(searchValue)) {
+            row.style.display = ""
+            results += 1
+        } else {
+            row.style.display = "none"
+        }
+    })
+    noResults.style.display = results == 0 ? "table-row" : "none"
+}
 
-    noResults.style.display = visibleCount === 0 ? 'table-row' : '';
-});
+
+searchBar.addEventListener("input", search)
+searchIcon.addEventListener("click", search)
+searchIcon.addEventListener("keydown", e => {
+    if (e.key == "Enter") search()
+})
