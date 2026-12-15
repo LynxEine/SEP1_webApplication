@@ -63,7 +63,7 @@ main {
 }
 
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
     #main-content {
         column-gap: 6rem;
     }

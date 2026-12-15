@@ -38,7 +38,7 @@ span {
     }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
     p {
         padding-inline: clamp(10vw, 25vw, 25vw);
     }

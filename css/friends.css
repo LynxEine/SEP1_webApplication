@@ -148,7 +148,7 @@ tr[data-friend] {
     }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
     :root{
         --td-th-height: 4.5rem;
         --td-th-width: 19rem;

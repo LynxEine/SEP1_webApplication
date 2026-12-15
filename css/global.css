@@ -237,7 +237,7 @@ header {
     }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
     main {
         font-size: var(--desktop-main-ft);
     }
