@@ -1,7 +1,7 @@
 {
   "friends": [
     {
-      "username": "Lynx",
+      "name": "Lynx",
       "records": [
         {
           "review": "Nice songs!",
@@ -34,39 +34,38 @@
           }
         },
         {
-          "review": "Amazing story!",
-          "rating": 10,
+          "review": "Not my type of humor",
+          "rating": 3,
           "watchDate": {
-            "day": 10,
-            "month": 22,
-            "year": 2025
+            "day": 13,
+            "month": 12,
+            "year": 2026
           },
           "contentUnit": {
-            "bestSongTitle": "I know it's today",
-            "length": {
-              "totalSeconds": 5400
-            },
-            "title": "Shrek",
-            "author": "Andrew Adamson and Vicky Jenson",
+            "numberOfSeasons": 0,
+            "title": "Rick and Morty",
+            "author": "Unknown",
             "productionDate": {
-              "day": 18,
-              "month": 5,
-              "year": 2001
+              "day": 16,
+              "month": 1,
+              "year": 2019
             },
             "genres": [
-              "ADVENTURE",
-              "FANTASY"
+              "COMEDY",
+              "FANTASY",
+              "ADVENTURE"
             ],
             "ratings": [
-              10
+              10,
+              3
             ],
-            "class-type": "Musical"
+            "class-type": "Series"
           }
         }
       ]
     },
     {
-      "username": "Yaro",
+      "name": "Yaro",
       "records": [
         {
           "review": "Rick: Listen, Morty, I hate to break it to you, but what people call \"love\" is just a chemical reaction that compels animals to breed. It hits hard, Morty, then it slowly fades, leaving you stranded in a failing marriage. I did it. Your parents are gonna do it",
@@ -91,7 +90,8 @@
               "ADVENTURE"
             ],
             "ratings": [
-              10
+              10,
+              3
             ],
             "class-type": "Series"
           }
@@ -99,10 +99,10 @@
       ]
     },
     {
-      "username": "Avely",
+      "name": "Avely",
       "records": [
         {
-          "review": "Amazing movie! ",
+          "review": "Cool! ",
           "rating": 9,
           "watchDate": {
             "day": 16,

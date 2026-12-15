@@ -53,31 +53,37 @@
         "ADVENTURE"
       ],
       "ratings": [
-        10
+        10,
+        3
       ],
       "class-type": "Series"
     },
     {
-  
-        "bestSongTitle": "I know it's today",
-        "length": {
+      "numberOfPages": 0,
+      "title": "Arrival",
+      "author": "Unknown",
+      "genres": [],
+      "ratings": [],
+      "class-type": "Book"
+    },
+    {
+      "bestSongTitle": "I know it\u0027s today",
+      "length": {
         "totalSeconds": 5400
-            },
-         "title": "Shrek",
-         "author": "Andrew Adamson and Vicky Jenson",
-         "productionDate": {
-         "day": 18,
-         "month": 5,
-         "year": 2001
-            },
-         "genres": [
-            "ADVENTURE",
-            "FANTASY"
-            ],
-         "ratings": [
-              10
-            ],
-         "class-type": "Musical"
-          }
-      ]
+      },
+      "title": "Shrek",
+      "author": "Andrew Adamson and Vicky Jenson",
+      "productionDate": {
+        "day": 18,
+        "month": 5,
+        "year": 2001
+      },
+      "genres": [
+        "ADVENTURE",
+        "FANTASY"
+      ],
+      "ratings": [],
+      "class-type": "Musical"
     }
+  ]
+}

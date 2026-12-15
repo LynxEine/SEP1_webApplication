@@ -12,10 +12,10 @@ fetch("json/friends.json")
     .catch(errorFunction)
 
 function savingAndDisplayingData(data) {
-    const friend = data.friends.find(friend => friend.username === selectedFriend)
+    const friend = data.friends.find(friend => friend.name === selectedFriend)
     if (!friend) return
 
-    friendHeading.textContent = friend.username
+    friendHeading.textContent = friend.name
 
     if (friend.records.length === 0) {
         const message = document.createElement("p")

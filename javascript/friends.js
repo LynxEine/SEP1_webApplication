@@ -18,14 +18,14 @@ fetch("json/friends.json")
 function savingData(data){
     const friends= data.friends
 
-    friends.sort((a,b)=> a.username.localeCompare(b.username))
+    friends.sort((a,b)=> a.name.localeCompare(b.name))
 
     for (const friend of friends) {
         const tableRow = document.createElement("tr")
         tableRow.tabIndex = 0
 
         const nameData = document.createElement("td")
-        nameData.textContent = friend.username
+        nameData.textContent = friend.name
 
         const recordsData = document.createElement("td")
         recordsData.textContent = friend.records.length
@@ -33,19 +33,19 @@ function savingData(data){
         tableRow.append(nameData, recordsData)
         noResults.before(tableRow)
 
-        tableRow.addEventListener("click", ()=> clickTabelRow(friend.username))
+        tableRow.addEventListener("click", ()=> clickTabelRow(friend.name))
         tableRow.addEventListener("keydown", e=>{
             if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault()
-                clickTabelRow(friend.username)
+                clickTabelRow(friend.name)
             }
         })
     }
 
 }
 
-function clickTabelRow(username){
-    localStorage.setItem("selectedFriend", username)
+function clickTabelRow(name){
+    localStorage.setItem("selectedFriend", name)
     window.open("friend-details.html", "_self")
 }
 
