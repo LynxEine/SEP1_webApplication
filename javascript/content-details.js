@@ -34,29 +34,29 @@ function savingAndDisplayingData(data){
     numberOfPagesDiv.style.display = "none"
     numberOfSeasonsDiv.style.display = "none"
     bestSongDiv.style.display = "none" */
-
+    console.log(unit.ratings.length)
     contentHeading.textContent = unit.title
     contentAuthor.textContent = unit.author
     contentGenres.textContent = unit.genres.length ? unit.genres.map(g => g.charAt(0) + g.slice(1).toLowerCase()).join(", ") : "Unknown"
     contentCategory.textContent = unit["class-type"]
     contentDateOfProduction.textContent = unit.productionDate.day + "." + unit.productionDate.month + "." + unit.productionDate.year
     contentAverageRating.textContent = unit.ratings.length ? (unit.ratings.reduce((a, b) => a + b, 0) / unit.ratings.length).toFixed(1) : "Not rated yet"
-    contentNumberOfWatches.textContent = unit.numberOfWatches ?? "0"
+    contentNumberOfWatches.textContent = unit.ratings.length
     contentLength.textContent = unit.length ? Math.floor(unit.length.totalSeconds / 3600) + "h " + Math.floor(unit.length.totalSeconds % 3600 / 60) + "min" : ""
-    contentBestSong.textContent = unit.bestSongTitle ?? ""
-    contentNumberOfPages.textContent = unit.numberOfPages ?? ""
-    contentNumberOfSeasons.textContent = unit.numberOfSeasons ?? ""
-    if (unit["class-type"] == "Musical"){
+    contentBestSong.textContent = unit.bestSongTitle == null ? "Unknown" : unit.bestSongTitle
+    contentNumberOfPages.textContent = unit.numberOfPages === 0 ? "Unknown" : unit.numberOfPages
+    contentNumberOfSeasons.textContent = unit.numberOfSeasons === 0 ? "Unknown" : unit.numberOfSeasons
+    if (unit["class-type"] === "Musical"){
         lengthDiv.hidden = false
         bestSongDiv.hidden = false
     }
-    else if (unit["class-type"] == "Film"){
+    else if (unit["class-type"] === "Film"){
         lengthDiv.hidden = false
     }
-    else if (unit["class-type"] == "Series"){
+    else if (unit["class-type"] === "Series"){
         numberOfSeasonsDiv.hidden = false
     }
-    else if (unit["class-type"] == "Book"){
+    else if (unit["class-type"] === "Book"){
         numberOfPagesDiv.hidden = false
     }
 }

@@ -108,6 +108,20 @@ tr[data-friend] {
     background-color: var(--color-grey-scrollbar-hover);
 }
 
+.friend-list-content {
+    --td-th-width: 8rem;
+}
+.friend-list-content table {
+    width: 100%;
+}
+.friend-list-content .table {
+    position: relative;
+}
+.friend-list-content .table {
+    position: relative;
+    border-radius: 1rem;
+}
+
 @media (min-width: 768px) {
     .search-bar-container {
         width: 60%;
@@ -123,9 +137,18 @@ tr[data-friend] {
         margin-bottom: 2rem;
     }
 
+    .friend-list-content {
+        --td-th-width: 19rem;
+    }
+    .friend-list-content .table {
+        position: static;
+    }
+    .friend-list-content .table {
+        position: static;
+    }
 }
 
-@media (min-width: 1500px) {
+@media (min-width: 1024px) {
     :root{
         --td-th-height: 4.5rem;
         --td-th-width: 19rem;
@@ -138,23 +161,6 @@ tr[data-friend] {
     .search-icon{
         width: auto;
         height: 2.5rem;
-        src: "/images/big-search-icon";
     }
 
-}
-@media (max-width: 767px) {
-    .friend-list-content {
-        --td-th-width: 8rem;
-    }
-    .friend-list-content table {
-        width: 100%;
-    }
-    .friend-list-content .table {
-        position: relative;
-    }
-    .friend-list-content .table {
-        position: relative;
-        width: 92%;
-        border-radius: 1rem;
-    }
 }

@@ -41,7 +41,7 @@ margin-bottom: 3rem;
     margin: 0.5rem;
 }
 
-label{
+span{
     color: var(--color-blue);
     margin-right: 0.2rem;
 }

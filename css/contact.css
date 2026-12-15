@@ -35,7 +35,7 @@ main {
     border-radius: 1.4rem;
 }
 
-#main-content > div p {
+#main-content > div a {
     display: block;
     margin: 0;
     color: var(--color-grey);
