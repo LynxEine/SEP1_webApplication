@@ -36,6 +36,13 @@ function savingData(data){
 
         tableRow.addEventListener("click", () => clickTableRow(unit.title))
 
+        tableRow.addEventListener("keyup", e => {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault()
+                clickTableRow(unit.title)
+            }
+        })
+
         function clickTableRow(unit){
             localStorage.setItem("selectedContentUnit", unit)
             window.open("content-details.html", "_self")

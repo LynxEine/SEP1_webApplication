@@ -44,6 +44,7 @@ body{
 
 .search-icon{
     margin-right: 0.5rem;
+    cursor: pointer;
 }
 
 p{
@@ -125,6 +126,9 @@ table {
     background-color: var(--color-grey-scrollbar-hover);
 }
 
+td {
+    cursor: pointer;
+}
 
 tr:focus-visible,
 .search-icon:focus-visible, 
