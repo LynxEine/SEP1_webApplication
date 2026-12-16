@@ -28,6 +28,7 @@
               "FANTASY"
             ],
             "ratings": [
+              8,
               8
             ],
             "class-type": "Musical"
@@ -57,7 +58,41 @@
             ],
             "ratings": [
               10,
-              3
+              3,
+              9,
+              9
+            ],
+            "class-type": "Series"
+          }
+        },
+        {
+          "review": "Amazing animtaion and drawings :3",
+          "rating": 10,
+          "watchDate": {
+            "day": 16,
+            "month": 12,
+            "year": 2026
+          },
+          "contentUnit": {
+            "numberOfSeasons": 2,
+            "title": "Arcane",
+            "author": "Christian Linke and Alex Yee",
+            "productionDate": {
+              "day": 6,
+              "month": 11,
+              "year": 2021
+            },
+            "genres": [
+              "ACTION",
+              "ADVENTURE",
+              "FANTASY",
+              "SCI_FI"
+            ],
+            "ratings": [
+              9,
+              9,
+              10,
+              8
             ],
             "class-type": "Series"
           }
@@ -91,9 +126,74 @@
             ],
             "ratings": [
               10,
-              3
+              3,
+              9,
+              9
             ],
             "class-type": "Series"
+          }
+        },
+        {
+          "review": "A great movie about misunderstanding aliens ;3",
+          "rating": 9,
+          "watchDate": {
+            "day": 8,
+            "month": 11,
+            "year": 2025
+          },
+          "contentUnit": {
+            "length": {
+              "totalSeconds": 6960
+            },
+            "title": "Arrival",
+            "author": "Ted Chaing",
+            "productionDate": {
+              "day": 2,
+              "month": 9,
+              "year": 2016
+            },
+            "genres": [
+              "DRAMA",
+              "SCI_FI",
+              "THRILLER"
+            ],
+            "ratings": [
+              9,
+              9
+            ],
+            "class-type": "Film"
+          }
+        },
+        {
+          "review": "The movie breaks disney era!",
+          "rating": 7,
+          "watchDate": {
+            "day": 16,
+            "month": 12,
+            "year": 2015
+          },
+          "contentUnit": {
+            "bestSongTitle": "All Star",
+            "length": {
+              "totalSeconds": 5400
+            },
+            "title": "Shrek",
+            "author": "Andrew Adamson and Vicky Jenson",
+            "productionDate": {
+              "day": 7,
+              "month": 9,
+              "year": 2001
+            },
+            "genres": [
+              "ADVENTURE",
+              "COMEDY",
+              "FANTASY"
+            ],
+            "ratings": [
+              8,
+              7
+            ],
+            "class-type": "Musical"
           }
         }
       ]
@@ -122,9 +222,336 @@
             },
             "genres": [],
             "ratings": [
-              9
+              9,
+              10
             ],
             "class-type": "Film"
+          }
+        },
+        {
+          "review": "Hilarious story!",
+          "rating": 9,
+          "watchDate": {
+            "day": 4,
+            "month": 12,
+            "year": 2020
+          },
+          "contentUnit": {
+            "numberOfSeasons": 0,
+            "title": "Rick and Morty",
+            "author": "Unknown",
+            "productionDate": {
+              "day": 16,
+              "month": 1,
+              "year": 2019
+            },
+            "genres": [
+              "COMEDY",
+              "FANTASY",
+              "ADVENTURE"
+            ],
+            "ratings": [
+              10,
+              3,
+              9,
+              9
+            ],
+            "class-type": "Series"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Alecu",
+      "records": [
+        {
+          "review": "Amazing show!",
+          "rating": 9,
+          "watchDate": {
+            "day": 12,
+            "month": 12,
+            "year": 2025
+          },
+          "contentUnit": {
+            "numberOfSeasons": 2,
+            "title": "Arcane",
+            "author": "Christian Linke and Alex Yee",
+            "productionDate": {
+              "day": 6,
+              "month": 11,
+              "year": 2021
+            },
+            "genres": [
+              "ACTION",
+              "ADVENTURE",
+              "FANTASY",
+              "SCI_FI"
+            ],
+            "ratings": [
+              9,
+              9,
+              10,
+              8
+            ],
+            "class-type": "Series"
+          }
+        },
+        {
+          "review": "Funny characters!",
+          "rating": 9,
+          "watchDate": {
+            "day": 6,
+            "month": 6,
+            "year": 2020
+          },
+          "contentUnit": {
+            "numberOfSeasons": 0,
+            "title": "Rick and Morty",
+            "author": "Unknown",
+            "productionDate": {
+              "day": 16,
+              "month": 1,
+              "year": 2019
+            },
+            "genres": [
+              "COMEDY",
+              "FANTASY",
+              "ADVENTURE"
+            ],
+            "ratings": [
+              10,
+              3,
+              9,
+              9
+            ],
+            "class-type": "Series"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Daniil",
+      "records": [
+        {
+          "review": "Such an amazing movie!",
+          "rating": 10,
+          "watchDate": {
+            "day": 12,
+            "month": 10,
+            "year": 2026
+          },
+          "contentUnit": {
+            "length": {
+              "totalSeconds": 10143
+            },
+            "title": "Interstellar",
+            "author": "Unknown",
+            "productionDate": {
+              "day": 26,
+              "month": 10,
+              "year": 2014
+            },
+            "genres": [],
+            "ratings": [
+              9,
+              10
+            ],
+            "class-type": "Film"
+          }
+        },
+        {
+          "review": "Good songs!",
+          "rating": 8,
+          "watchDate": {
+            "day": 14,
+            "month": 11,
+            "year": 2024
+          },
+          "contentUnit": {
+            "bestSongTitle": "All Star",
+            "length": {
+              "totalSeconds": 5400
+            },
+            "title": "Shrek",
+            "author": "Andrew Adamson and Vicky Jenson",
+            "productionDate": {
+              "day": 7,
+              "month": 9,
+              "year": 2001
+            },
+            "genres": [
+              "ADVENTURE",
+              "COMEDY",
+              "FANTASY"
+            ],
+            "ratings": [
+              8,
+              7
+            ],
+            "class-type": "Musical"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Luke",
+      "records": [
+        {
+          "review": "Good storyline!",
+          "rating": 8,
+          "watchDate": {
+            "day": 16,
+            "month": 9,
+            "year": 2021
+          },
+          "contentUnit": {
+            "length": {
+              "totalSeconds": 10680
+            },
+            "title": "The Lord of the Rings: The Fellowship of the Ring",
+            "author": "Peter Jackson",
+            "productionDate": {
+              "day": 10,
+              "month": 12,
+              "year": 2001
+            },
+            "genres": [
+              "ACTION",
+              "ADVENTURE",
+              "COMEDY",
+              "FANTASY"
+            ],
+            "ratings": [
+              8
+            ],
+            "class-type": "Film"
+          }
+        },
+        {
+          "review": "The story was okay, could have been better.",
+          "rating": 7,
+          "watchDate": {
+            "day": 8,
+            "month": 10,
+            "year": 2019
+          },
+          "contentUnit": {
+            "numberOfPages": 1840,
+            "title": "Percy Jackson \u0026 the Olympians",
+            "author": "Rick Riordan",
+            "productionDate": {
+              "day": 28,
+              "month": 6,
+              "year": 2005
+            },
+            "genres": [
+              "ADVENTURE",
+              "FANTASY"
+            ],
+            "ratings": [
+              7
+            ],
+            "class-type": "Book"
+          }
+        },
+        {
+          "review": "Amazing characters and story!",
+          "rating": 9,
+          "watchDate": {
+            "day": 4,
+            "month": 5,
+            "year": 2023
+          },
+          "contentUnit": {
+            "numberOfSeasons": 2,
+            "title": "Arcane",
+            "author": "Christian Linke and Alex Yee",
+            "productionDate": {
+              "day": 6,
+              "month": 11,
+              "year": 2021
+            },
+            "genres": [
+              "ACTION",
+              "ADVENTURE",
+              "FANTASY",
+              "SCI_FI"
+            ],
+            "ratings": [
+              9,
+              9,
+              10,
+              8
+            ],
+            "class-type": "Series"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Aniara",
+      "records": [
+        {
+          "review": "Loved actors!",
+          "rating": 8,
+          "watchDate": {
+            "day": 1,
+            "month": 12,
+            "year": 2026
+          },
+          "contentUnit": {
+            "bestSongTitle": "Circle of Life",
+            "length": {
+              "totalSeconds": 5304
+            },
+            "title": "Lion King",
+            "author": "Roger Allers",
+            "productionDate": {
+              "day": 24,
+              "month": 6,
+              "year": 1994
+            },
+            "genres": [
+              "ADVENTURE",
+              "FANTASY"
+            ],
+            "ratings": [
+              8,
+              8
+            ],
+            "class-type": "Musical"
+          }
+        },
+        {
+          "review": "Amazing songs!",
+          "rating": 8,
+          "watchDate": {
+            "day": 15,
+            "month": 12,
+            "year": 2021
+          },
+          "contentUnit": {
+            "numberOfSeasons": 2,
+            "title": "Arcane",
+            "author": "Christian Linke and Alex Yee",
+            "productionDate": {
+              "day": 6,
+              "month": 11,
+              "year": 2021
+            },
+            "genres": [
+              "ACTION",
+              "ADVENTURE",
+              "FANTASY",
+              "SCI_FI"
+            ],
+            "ratings": [
+              9,
+              9,
+              10,
+              8
+            ],
+            "class-type": "Series"
           }
         }
       ]

@@ -17,6 +17,7 @@
         "FANTASY"
       ],
       "ratings": [
+        8,
         8
       ],
       "class-type": "Musical"
@@ -34,7 +35,8 @@
       },
       "genres": [],
       "ratings": [
-        9
+        9,
+        10
       ],
       "class-type": "Film"
     },
@@ -54,36 +56,119 @@
       ],
       "ratings": [
         10,
-        3
+        3,
+        9,
+        9
       ],
       "class-type": "Series"
     },
     {
-      "numberOfPages": 0,
+      "length": {
+        "totalSeconds": 6960
+      },
       "title": "Arrival",
-      "author": "Unknown",
-      "genres": [],
-      "ratings": [],
-      "class-type": "Book"
+      "author": "Ted Chaing",
+      "productionDate": {
+        "day": 2,
+        "month": 9,
+        "year": 2016
+      },
+      "genres": [
+        "DRAMA",
+        "SCI_FI",
+        "THRILLER"
+      ],
+      "ratings": [
+        9,
+        9
+      ],
+      "class-type": "Film"
     },
     {
-      "bestSongTitle": "I know it\u0027s today",
+      "length": {
+        "totalSeconds": 10680
+      },
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "author": "Peter Jackson",
+      "productionDate": {
+        "day": 10,
+        "month": 12,
+        "year": 2001
+      },
+      "genres": [
+        "ACTION",
+        "ADVENTURE",
+        "COMEDY",
+        "FANTASY"
+      ],
+      "ratings": [
+        8
+      ],
+      "class-type": "Film"
+    },
+    {
+      "bestSongTitle": "All Star",
       "length": {
         "totalSeconds": 5400
       },
       "title": "Shrek",
       "author": "Andrew Adamson and Vicky Jenson",
       "productionDate": {
-        "day": 18,
-        "month": 5,
+        "day": 7,
+        "month": 9,
         "year": 2001
+      },
+      "genres": [
+        "ADVENTURE",
+        "COMEDY",
+        "FANTASY"
+      ],
+      "ratings": [
+        8,
+        7
+      ],
+      "class-type": "Musical"
+    },
+    {
+      "numberOfSeasons": 2,
+      "title": "Arcane",
+      "author": "Christian Linke and Alex Yee",
+      "productionDate": {
+        "day": 6,
+        "month": 11,
+        "year": 2021
+      },
+      "genres": [
+        "ACTION",
+        "ADVENTURE",
+        "FANTASY",
+        "SCI_FI"
+      ],
+      "ratings": [
+        9,
+        9,
+        10,
+        8
+      ],
+      "class-type": "Series"
+    },
+    {
+      "numberOfPages": 1840,
+      "title": "Percy Jackson \u0026 the Olympians",
+      "author": "Rick Riordan",
+      "productionDate": {
+        "day": 28,
+        "month": 6,
+        "year": 2005
       },
       "genres": [
         "ADVENTURE",
         "FANTASY"
       ],
-      "ratings": [],
-      "class-type": "Musical"
+      "ratings": [
+        7
+      ],
+      "class-type": "Book"
     }
   ]
 }
